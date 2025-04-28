@@ -1,4 +1,8 @@
-This document describes all the options currently provided by ExplorerPatcher. This is valid for and was compiled at the time of version 22000.343.41.12. Although I strive to keep this up to date, some things might change slightly in the future. If you notice any inconsistencies, feel free to mention them for fixing in the [Discussions](https://github.com/valinet/ExplorerPatcher/discussions) section.
+This document describes all the options currently provided by ExplorerPatcher.
+
+Valid for version `22621.4317.67.1`.
+
+Although I strive to keep this up to date, some things might change slightly in the future. If you notice any inconsistencies, feel free to mention them for fixing in the [Discussions](https://github.com/valinet/ExplorerPatcher/discussions) section.
 
 - [Taskbar](#Taskbar)
 - [System Tray](#System-Tray)
@@ -55,32 +59,12 @@ When using the Windows 10 taskbar, the following locations are supported:
 * Right
 * Top
 
-<!-- When using the Windows 11 taskbar, the following locations are supported:
-* Bottom (default)
-* Top
-
-Note: This setting is not available when using the Windows 11 taskbar on Windows 11 build 22621 or higher (22H2). -->
-
 A much more convenient way to move the taskbar is to drag it to your desired location on screen. Make sure that the taskbar is unlocked by unticking `Lock the taskbar` or `Lock all taskbars` in the taskbar right click menu. 
 
 You can also move it to other monitors - this allows you to move the main taskbar (the one that contains the system tray) to a secondary monitor. This was actually a bug in Windows 10 that was fixed in Windows 11, but ExplorerPatcher restored this functionality due to popular demand.
 
-<!-- Although it may not be obvious, when using the Windows 10 taskbar, you don't have to actually use this. You can actually achieve much more by right clicking any taskbar and unticking "Lock the taskbar" or "Lock all taskbars". Then, simply drag any of the taskbars to dock it to whatever edge of the screen you'd like.  -->
-
 > ![image](https://user-images.githubusercontent.com/6503598/150659429-ef73a3ae-0845-4ec3-87b7-0c2a061dc429.png)
 *Don't see additional taskbars on a multi-monitor configuration? Maybe you need to enable that: right click the main taskbar, choose "Taskbar settings", expand "Taskbar behaviors" and check "Show my taskbar on all displays".*
-
-<!-- ## Extra button should be
-
-It allows you to choose how the button having the Cortana icon should act:
-
-* Stay hidden (default)
-* Be visible and open Cortana when clicked (only when using the Windows 10 taskbar)
-* Be visible and open Widgets when clicked
-
->![image](https://user-images.githubusercontent.com/6503598/150659475-02cb95dc-f1ce-490b-9528-38e3d2140cc0.png)
->
-> Appearance of the Cortana button on the Windows 10 taskbar -->
 
 ## Search:
 
@@ -574,18 +558,6 @@ When pressing `Alt`+`F4` on the desktop, the "Shut Down Windows" dialog is displ
 - Hibernate
 - Shut down (default)
 - Restart
-
-<!-- ## Snap Assist style
-
-Configure the appearance of the Snap Assist functionality:
-
-> ![image](https://user-images.githubusercontent.com/6503598/150660930-a74d31ec-c5a8-42f5-97c2-2d96d1efa5a0.png)
->
-> Windows 11 appearance (default)
-
-> ![image](https://user-images.githubusercontent.com/6503598/150660936-aef575cb-3e03-45e3-a6a1-80473d2289c4.png)
->
-> Windows 10 appearance -->
 
 ## Prevent the following Control Panel links from being redirected to the Settings app:
 
