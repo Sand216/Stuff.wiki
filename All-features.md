@@ -22,14 +22,12 @@ This changes the taskbar implementation.
     Enables the familiar Windows 10 taskbar. It supports all the familiar features, like enabling button labels (never combine), separate network/volume/battery indicators, docking to the top/bottom/right/left side of the screen, plus customizable options via ExplorerPatcher.
 
     > ![image](https://user-images.githubusercontent.com/6503598/150659166-9b980623-66dc-4716-8c7a-72521cc23c98.png)
-    >
     > Windows 10 taskbar
 
-- #### Windows 11 
+- #### Windows 11 (Default after 24H2)
     Enables the Windows 11 taskbar. The network/volume/battery indicators are grouped in a single button that opens the "Control Center".
 
     > ![image](https://user-images.githubusercontent.com/6503598/150659189-c3381a2b-2836-4296-933f-002e67277aa2.png)
-    >
     > Windows 11 taskbar
 
     ExplorerPatcher enhances it by providing an enhanced context menu that displays proper options, as the legacy taskbar did, including Task Manager:
@@ -45,7 +43,6 @@ This changes the taskbar implementation.
     Enables the new, reverse engineered version of the Windows 10 taskbar. It's main purpose is to combat the Windows 10 taskbar nukes the 24H2 update brings, and it fully functions on 24H2. It also comes with a few perks not available with the standard Windows 10 taskbar. Read more about it here: [ExplorerPatcher's Taskbar Implementation](https://github.com/valinet/ExplorerPatcher/wiki/ExplorerPatcher's-taskbar-implementation).
 
     > ![image](https://raw.githubusercontent.com/SandTechStuff/Stuff/refs/heads/main/ExplorerPatcher_Wiki/ep_taskbar.png)
-    >
     > ExplorerPatcher taskbar with it's perks, including Windows 11 icons and centering. 
 
 ## Primary/secondary taskbar location on screen:
@@ -74,13 +71,11 @@ You can also move it to other monitors - this allows you to move the main taskba
     Displays an icon that opens Windows Search (`Win`+`Q`) when clicked.
 
     > ![image](https://user-images.githubusercontent.com/6503598/150659541-6088837a-5fb3-481f-bdda-c57d6ff62ee5.png)
-    >
     > *Appearance of the Search button on the Windows 10 taskbar*
 - #### Show search box
     Displays a box that when clicked, opens search. It is currently buggy on Windows 11 and disappears temporarily when search is opened.
 
     > ![https://raw.githubusercontent.com/SandTechStuff/Stuff/refs/heads/main/ExplorerPatcher_Wiki/searchbox.png](https://raw.githubusercontent.com/SandTechStuff/Stuff/refs/heads/main/ExplorerPatcher_Wiki/searchbox.png)
-    > 
     > *Appearence of the Search box on the Windows 10 taskbar*
 
 ## Show Task View button:
@@ -88,7 +83,6 @@ You can also move it to other monitors - this allows you to move the main taskba
 Displays an icon that opens Task View (`Win`+`Tab`) when clicked.
 
 > ![image](https://user-images.githubusercontent.com/6503598/150659564-ebe71257-35b5-468d-8f10-00371c7f08e0.png)
->
 > *Appearance of the Task View button on the Windows 10 taskbar*
 
 ## Automatically hide the taskbar:
@@ -104,11 +98,9 @@ Allows easy customization of the icon that is displayed when using the Windows 1
 
 - #### Windows 11
     > ![image](https://user-images.githubusercontent.com/6503598/150659661-6b697b9d-713e-457c-9fe8-3ee0c028f2cc.png)
-    >
     > *With standard Windows 10 taskbar*
 
     >![image](https://raw.githubusercontent.com/SandTechStuff/Stuff/refs/heads/main/ExplorerPatcher_Wiki/win11Icons.png)
-    >
     > *With Windows 10 (ExplorerPatcher) taskbar*
 
 ## Primary/secondary taskbar alignment:
@@ -116,7 +108,7 @@ Allows easy customization of the icon that is displayed when using the Windows 1
 Allows you to center the taskbar buttons on the Windows 10 taskbar in multiple ways.
 
 - #### At screen edge (default)
-    None centered/Left aligned taskbar buttons
+    Left aligned program and system buttons.
 - #### Centered
     Centered program buttons, but system buttons (Start, Search, and Task View) are still on the left.
 
@@ -225,25 +217,23 @@ This allows changing the style of the taskbar tray overflow.
 
 - #### Windows 10
 
-
     > ![Image](https://raw.githubusercontent.com/SandTechStuff/Stuff/refs/heads/main/ExplorerPatcher_Wiki/10Overflow.png)
     >
     > Windows 10 style for the tray overflow
 
 - #### Windows 11
     
-
     > ![Image](https://raw.githubusercontent.com/SandTechStuff/Stuff/refs/heads/main/ExplorerPatcher_Wiki/11Overflow.png)
     >
     > Windows 11 21H2-early 22H2 style for the tray overflow
 
 ## Choosing "Open Network & Internet settings" when right clicking the network icon should open:
 
-* Network section in the Settings app (default)
-* Network and Sharing Center in Control Panel
-* Network Connections in Control Panel
+- Network section in the Settings app (default)
+- Network and Sharing Center in Control Panel
+- Network Connections in Control Panel
 
-This allows you what clicking on this item in the context menu of the network icon should do.
+This allows you to decide what clicking on this item in the context menu of the network icon should do.
 
 > ![image](https://user-images.githubusercontent.com/6503598/150660045-3785c3ea-6283-469d-92d4-a6e46b0a0feb.png)
 
@@ -251,45 +241,52 @@ This allows you what clicking on this item in the context menu of the network ic
 
 - #### Network
 
-    * Control Center
-    * Windows 11 WiFi flyout
-    > ![image](https://user-images.githubusercontent.com/6503598/150660069-75805500-95e7-45c5-b48f-5178898a02b9.png)
-    * Windows 10 flyout (default)
-    > ![image](https://user-images.githubusercontent.com/6503598/150660078-0e1495c6-d558-4bdd-a31c-4b69ad1d5015.png)
-    * Windows 8 flyout
-    > ![image](https://user-images.githubusercontent.com/6503598/150660088-5a604761-8e26-47c7-8183-3e7d8492beab.png)
-    * Network section in the Settings app (default)
-    * Network and Sharing Center in Control Panel
-    * Network Connections in Control Panel
+    - Control Center
+    - Windows 11 WiFi flyout
+        > ![image](https://user-images.githubusercontent.com/6503598/150660069-75805500-95e7-45c5-b48f-5178898a02b9.png)
+    - Windows 10 flyout (default)
+        > ![image](https://user-images.githubusercontent.com/6503598/150660078-0e1495c6-d558-4bdd-a31c-4b69ad1d5015.png)
+    - Windows 8 flyout
+
+        > [!Warning]
+        > This option does not work since Windows 11 24h2 because the Windows 8 flyout was removed.
+
+        > ![image](https://user-images.githubusercontent.com/6503598/150660088-5a604761-8e26-47c7-8183-3e7d8492beab.png)
+    - Network section in the Settings app
+    - Network and Sharing Center in Control Panel
+    - Network Connections in Control Panel
 
 - #### Sound
 
-    * Windows 10 flyout (default)
-    > ![image](https://user-images.githubusercontent.com/6503598/150660107-cadf7f2a-512a-4395-967e-c92bcf27bab8.png)
-    * Windows 7 flyout
-    > ![image](https://user-images.githubusercontent.com/6503598/150660118-b3fd2fcc-9e5a-4229-98aa-0442323a9058.png)
+    - Windows 10 flyout (default)
+        > ![image](https://user-images.githubusercontent.com/6503598/150660107-cadf7f2a-512a-4395-967e-c92bcf27bab8.png)
+    - Windows 7 flyout
+        > ![image](https://user-images.githubusercontent.com/6503598/150660118-b3fd2fcc-9e5a-4229-98aa-0442323a9058.png)
 
 - #### Clock
-    * Windows 11 flyout
-    > ![image](https://user-images.githubusercontent.com/6503598/150660132-a361d24d-7e5e-489c-b92a-12449db79670.png)
-    * Windows 10 flyout
-    > ![image](https://user-images.githubusercontent.com/6503598/150660142-5d99ffeb-88ff-4542-9f91-c0ecc917cc78.png)
-    * Windows 7
-    > ![image](https://user-images.githubusercontent.com/6503598/150660148-79e3f7ad-44a2-42d5-8b17-9412eaa5ef47.png)
+    - Windows 11 flyout
+        > ![image](https://user-images.githubusercontent.com/6503598/150660132-a361d24d-7e5e-489c-b92a-12449db79670.png)
+    - Windows 10 flyout
+        > ![image](https://raw.githubusercontent.com/SandTechStuff/Stuff/refs/heads/main/ExplorerPatcher_Wiki/10Clock.png)
+    - Windows 7 flyout
+        > ![image](https://user-images.githubusercontent.com/6503598/150660148-79e3f7ad-44a2-42d5-8b17-9412eaa5ef47.png)
 
 - #### Battery
-    * Windows 10 flyout
-    > ![image](https://user-images.githubusercontent.com/6503598/150660175-4d7a074e-ac1a-4475-9bf5-bfdff7427287.png)
-    * Windows 7 flyout (not recommended); instead, use [Battery Mode](https://github.com/tarcode-apps/BatteryMode)
-    > ![image](https://user-images.githubusercontent.com/6503598/150660184-c6c80b65-433e-4866-846d-9dd71d4306fb.png)
+    - Windows 10 flyout
+        > [!Warning]
+        > This option does not work since Windows 11 24h2. Microsoft changed the quick actions design on 25951+ which causes the battery flyout to crash/not open. The only alternative solution currently is to use the Windows 7 battery flyout instead.
+
+        > ![image](https://user-images.githubusercontent.com/6503598/150660175-4d7a074e-ac1a-4475-9bf5-bfdff7427287.png)
+    - Windows 7 flyout (not recommended); instead, use [Battery Mode](https://github.com/tarcode-apps/BatteryMode)
+        > ![image](https://user-images.githubusercontent.com/6503598/150660184-c6c80b65-433e-4866-846d-9dd71d4306fb.png)
 
 - #### Language switcher
-    * Windows 11 (default)
-    > ![image](https://user-images.githubusercontent.com/6503598/150660214-1f886a3b-14a0-4aae-b75a-5328e406b26b.png)
-    * Windows 10 (with link to "Language Preferences")
-    > ![image](https://user-images.githubusercontent.com/6503598/150660222-dad34faf-4472-4e9d-8b36-27b57d41dcc4.png)
-    * Windows 10
-    > ![image](https://user-images.githubusercontent.com/6503598/150660230-e7fa351e-13c5-4644-b060-d44e0f8001f6.png)
+    - Windows 11 (default)
+        > ![image](https://user-images.githubusercontent.com/6503598/150660214-1f886a3b-14a0-4aae-b75a-5328e406b26b.png)
+    - Windows 10 (with link to "Language Preferences")
+        > ![image](https://user-images.githubusercontent.com/6503598/150660222-dad34faf-4472-4e9d-8b36-27b57d41dcc4.png)
+    - Windows 10
+        > ![image](https://user-images.githubusercontent.com/6503598/150660230-e7fa351e-13c5-4644-b060-d44e0f8001f6.png)
 
 # File Explorer
 
@@ -298,6 +295,9 @@ This allows you what clicking on this item in the context menu of the network ic
 Not recommended for most use cases. This option is extensively documented [here](https://github.com/valinet/ExplorerPatcher/wiki/Using-ExplorerPatcher-as-shell-extension).
 
 ## Disable the Windows 11 context menu:
+
+> [!Note]
+> This option toggles a know registry trick which doesn't involve ExplorerPatcher, so it doesn't revert itself after uninstalling ExplorerPatcher.
 
 This allows disabling the new context menu when right clicking on stuff in File Explorer:
 
@@ -562,9 +562,9 @@ When pressing `Alt`+`F4` on the desktop, the "Shut Down Windows" dialog is displ
 ## Prevent the following Control Panel links from being redirected to the Settings app:
 
 - **System / About page:** This makes it so that when you right click a This PC window and choose "Properties" or you choose "Properties" from the toolbar or ribbon, it will open the legacy "System" page in the Control Panel, instead of the Settings > System > About.
-- **Programs and Features:** This makes it so that when you click "Uninstall a program" in the ribbon or toolbar of a This PC window, it will open "Programs and Features in the Control Panel, instead of Settings > Apps > Apps and features.
-- **Adjust date/time:** This makes it so that when you right click the clock and choose "Adjust date/time", it will open the legacy Control Panel interface for configuring the clock, instead of Settings > Time & language > Date & time.
-- **Customize notification icons:** This makes it so that when you right click the clock and choose "Customize notification icons", it will open the legacy Control Panel interface for configuring the notification icons, instead of Settings > System > Notifications.
+- **Programs and Features** This makes it so that when you click "Uninstall a program" in the ribbon or toolbar of a This PC window, it will open "Programs and Features in the Control Panel, instead of Settings > Apps > Apps and features.
+- **Adjust date/time** This makes it so that when you right click the clock and choose "Adjust date/time", it will open the legacy Control Panel interface for configuring the clock, instead of Settings > Time & language > Date & time.
+- **Customize notification icons** This makes it so that when you right click the clock and choose "Customize notification icons", it will open the legacy Control Panel interface for configuring the notification icons, instead of Settings > System > Notifications.
 
 # Updates
 
