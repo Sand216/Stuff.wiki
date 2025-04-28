@@ -76,7 +76,7 @@ You can also move it to other monitors - this allows you to move the main taskba
     Displays a box that when clicked, opens search. It is currently buggy on Windows 11 and disappears temporarily when search is opened.
 
     > ![https://raw.githubusercontent.com/SandTechStuff/Stuff/refs/heads/main/ExplorerPatcher_Wiki/searchbox.png](https://raw.githubusercontent.com/SandTechStuff/Stuff/refs/heads/main/ExplorerPatcher_Wiki/searchbox.png)
-    > *Appearence of the Search box on the Windows 10 taskbar*
+    > *Appearance of the Search box on the Windows 10 taskbar*
 
 ## Show Task View button:
 
@@ -274,9 +274,8 @@ This allows you to decide what clicking on this item in the context menu of the 
 - #### Battery
 
     - Windows 10 flyout
-    
-        **⚠️ Warning:** This option does not work since Windows 11 24h2. Microsoft changed the quick actions design on 25951+ which causes the battery flyout to crash/not open. The only alternative solution currently is to use the Windows 7 battery flyout instead.
 
+        **⚠️ Warning:** This option does not work since Windows 11 24h2. Microsoft changed the quick actions design on 25951+ which causes the battery flyout to crash/not open. The only alternative solution currently is to use the Windows 7 battery flyout instead.
 
         > ![image](https://user-images.githubusercontent.com/6503598/150660175-4d7a074e-ac1a-4475-9bf5-bfdff7427287.png)
     - Windows 7 flyout (not recommended); instead, use [Battery Mode](https://github.com/tarcode-apps/BatteryMode)
