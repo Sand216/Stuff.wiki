@@ -248,10 +248,10 @@ This allows you to decide what clicking on this item in the context menu of the 
         > ![image](https://user-images.githubusercontent.com/6503598/150660078-0e1495c6-d558-4bdd-a31c-4b69ad1d5015.png)
     - Windows 8 flyout
 
-        > [!Warning]
-        > This option does not work since Windows 11 24h2 because the Windows 8 flyout was removed.
+        **⚠️ Warning:** This option does not work since Windows 11 24h2 because the Windows 8 flyout was removed.
 
         > ![image](https://user-images.githubusercontent.com/6503598/150660088-5a604761-8e26-47c7-8183-3e7d8492beab.png)
+
     - Network section in the Settings app
     - Network and Sharing Center in Control Panel
     - Network Connections in Control Panel
@@ -272,9 +272,11 @@ This allows you to decide what clicking on this item in the context menu of the 
         > ![image](https://user-images.githubusercontent.com/6503598/150660148-79e3f7ad-44a2-42d5-8b17-9412eaa5ef47.png)
 
 - #### Battery
+
     - Windows 10 flyout
-        > [!Warning]
-        > This option does not work since Windows 11 24h2. Microsoft changed the quick actions design on 25951+ which causes the battery flyout to crash/not open. The only alternative solution currently is to use the Windows 7 battery flyout instead.
+    
+        **⚠️ Warning:** This option does not work since Windows 11 24h2. Microsoft changed the quick actions design on 25951+ which causes the battery flyout to crash/not open. The only alternative solution currently is to use the Windows 7 battery flyout instead.
+
 
         > ![image](https://user-images.githubusercontent.com/6503598/150660175-4d7a074e-ac1a-4475-9bf5-bfdff7427287.png)
     - Windows 7 flyout (not recommended); instead, use [Battery Mode](https://github.com/tarcode-apps/BatteryMode)
@@ -296,7 +298,7 @@ Not recommended for most use cases. This option is extensively documented [here]
 
 ## Disable the Windows 11 context menu:
 
-> [!Note]
+> [!NOTE]
 > This option toggles a know registry trick which doesn't involve ExplorerPatcher, so it doesn't revert itself after uninstalling ExplorerPatcher.
 
 This allows disabling the new context menu when right clicking on stuff in File Explorer:
@@ -387,7 +389,7 @@ This allows you to apply the Windows 11 Mica material to the navigation bar of E
 
     > ![Image](https://raw.githubusercontent.com/SandTechStuff/Stuff/refs/heads/main/ExplorerPatcher_Wiki/10Start.png)
 
-> [!Note]
+> [!NOTE]
 > ExplorerPatcher provides different features depending on if you use the Windows 11 or 10 start menu.
 > 
 > Features with the `(10)` prefix are only available when using the Windows 10 Start menu.
