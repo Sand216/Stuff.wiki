@@ -562,9 +562,9 @@ When pressing `Alt`+`F4` on the desktop, the "Shut Down Windows" dialog is displ
 ## Prevent the following Control Panel links from being redirected to the Settings app:
 
 - **System / About page:** This makes it so that when you right click a This PC window and choose "Properties" or you choose "Properties" from the toolbar or ribbon, it will open the legacy "System" page in the Control Panel, instead of the Settings > System > About.
-- **Programs and Features** This makes it so that when you click "Uninstall a program" in the ribbon or toolbar of a This PC window, it will open "Programs and Features in the Control Panel, instead of Settings > Apps > Apps and features.
-- **Adjust date/time** This makes it so that when you right click the clock and choose "Adjust date/time", it will open the legacy Control Panel interface for configuring the clock, instead of Settings > Time & language > Date & time.
-- **Customize notification icons** This makes it so that when you right click the clock and choose "Customize notification icons", it will open the legacy Control Panel interface for configuring the notification icons, instead of Settings > System > Notifications.
+- **Programs and Features:** This makes it so that when you click "Uninstall a program" in the ribbon or toolbar of a This PC window, it will open "Programs and Features in the Control Panel, instead of Settings > Apps > Apps and features.
+- **Adjust date/time:** This makes it so that when you right click the clock and choose "Adjust date/time", it will open the legacy Control Panel interface for configuring the clock, instead of Settings > Time & language > Date & time.
+- **Customize notification icons:** This makes it so that when you right click the clock and choose "Customize notification icons", it will open the legacy Control Panel interface for configuring the notification icons, instead of Settings > System > Notifications.
 
 # Updates
 
