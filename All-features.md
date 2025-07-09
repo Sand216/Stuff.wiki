@@ -328,7 +328,7 @@ This allows you to use the This PC drive grouping from Windows 7. Hard disks and
     > ![image](https://raw.githubusercontent.com/SandTechStuff/Stuff/refs/heads/main/ExplorerPatcher_Wiki/11CommandBar.png)
 
 - #### Windows 11 Command Bar (classic Address Bar)
-    Use the Windows 11 command bar, but with the address bar from Windows 10.
+    Use the Windows 11 command bar, but with the address bar from Windows 10. Disfunctional on newer Windows 11 builds.
 - #### Windows 10 Ribbon
     Use the RibbonUI toolbar from Windows 10 instead of the command bar.
 
@@ -428,6 +428,8 @@ Directly opens the "All apps" list when you open the Start menu.
 
 Allows four tiles to be displayed in a row instead of three.
 
+> ![Image](https://raw.githubusercontent.com/SandTechStuff/Stuff/refs/heads/main/ExplorerPatcher_Wiki/moreTiles.png)
+
 ## `(10)` Corner preference:
 
 - #### Rounded corners, floating menu
@@ -436,15 +438,11 @@ Allows four tiles to be displayed in a row instead of three.
 
     > ![Image](https://raw.githubusercontent.com/SandTechStuff/Stuff/refs/heads/main/ExplorerPatcher_Wiki/floatingRounded.png)
 
-    > ![Image](https://raw.githubusercontent.com/SandTechStuff/Stuff/refs/heads/main/ExplorerPatcher_Wiki/roundedTiles.png)
-
 - #### Rounded corners, docked menu
 
     Makes the start menu background and tiles rounded.
 
     > ![Image](https://raw.githubusercontent.com/SandTechStuff/Stuff/refs/heads/main/ExplorerPatcher_Wiki/rounded.png)
-
-    > ![Image](https://raw.githubusercontent.com/SandTechStuff/Stuff/refs/heads/main/ExplorerPatcher_Wiki/roundedTiles.png)
 
 - #### Not rounded
 
